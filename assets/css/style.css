@@ -1,0 +1,152 @@
+/*GLOBAL*/
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*NAVBAR*/
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: #fff !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/*CONTAINER & HEADING*/
+main.container {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 1000px;
+}
+
+h1.fs-4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* table */
+.table-responsive {
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.table {
+  width: 100% !important;
+  margin-bottom: 0;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table thead.table-dark th {
+  background-color: #212529 !important;
+  color: #fff !important;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.table td {
+  background-color: #fff;
+}
+
+
+/* Gambar produk */
+.table img.product-img {
+  width: 60px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/*BUTTONS*/
+.btn {
+  border-radius: 0.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.btn-sm {
+  padding: 4px 8px;
+  font-size: 0.85rem;
+}
+
+.btn-primary {
+  font-weight: 500;
+}
+
+/*FOOTER*/
+footer {
+  background: #212529;
+  color: #ccc;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+  text-align: center;
+  padding: 10px 0;
+}
+
+
+@media (max-width: 992px) {
+  .navbar-brand {
+    font-size: 1rem;
+  }
+
+  h1.fs-4 {
+    font-size: 1rem;
+  }
+
+  .table {
+    font-size: 0.8rem;
+  }
+
+  .table img.product-img {
+    width: 45px;
+  }
+
+  .btn-sm {
+    padding: 3px 6px;
+    font-size: 0.75rem;
+  }
+
+  .table td .btn {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+  }
+
+  .table td .btn i {
+    font-size: 14px;
+    margin: 0;
+  }
+
+  footer {
+    font-size: 0.8rem;
+  }
+}
